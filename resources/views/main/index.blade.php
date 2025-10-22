@@ -14,8 +14,8 @@
       rel="canonical"
       href="https://getbootstrap.com/docs/5.3/examples/dashboard/"
     />
-    <script src="/assets/js/color-modes.js"></script>
-    <link href="/assets/dist/css/bootstrap.min.css" rel="stylesheet" />-->
+    <script src="{{ url('assets/js/color-modes.js') }}"></script>
+    <link href="{{ url('assets/css/bootstrap.min.css') }}" rel="stylesheet" />
     <meta name="theme-color" content="#712cf9" />
     <link href="{{ url('assets/css/dashboard.css') }}" rel="stylesheet" />
     <style>
@@ -640,7 +640,7 @@
       </div>
     </div>
     <script
-      src="../assets/dist/js/bootstrap.bundle.min.js"
+      src="{{ url('/assets/js/bootstrap.bundle.min.js') }}"
       class="astro-vvvwv3sm"
     ></script>
     <script
@@ -649,6 +649,6 @@
       crossorigin="anonymous"
       class="astro-vvvwv3sm"
     ></script>
-    <script src="assets/js/dashboard.js" class="astro-vvvwv3sm"></script>
+    <script src="{{ url('/assets/js/dashboard.js') }}" class="astro-vvvwv3sm"></script>
   </body>
 </html>
